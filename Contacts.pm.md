@@ -17,7 +17,7 @@ Returns user full name by id (first name + last name).
 
 #### `send(chat_id, user_id): undef`
 Sends contact of `user_id` to chat `chat_id`. If contact of `user_id` is not defined does nothing.
-* `chat_id` - Telegram user id.
+* `chat_id` - Telegram chat id.
 * `user_id` - Telegram user id.
 
 # Tests
