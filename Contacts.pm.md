@@ -4,7 +4,7 @@ Encapsulates work with bot contacts list.
 # API
 #### `new(api): object`
 Returns module instance.
-* `api` - Telegram bot [API object](https://github.com/Robertof/perl-www-telegram-botapi).
+* `api` - [[Telegram module|Telegram.pm]] instance.
 
 #### `add(user_id, contact): undef`
 Adds user to contact list.
