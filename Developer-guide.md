@@ -20,7 +20,7 @@ sub new {
 		$chat_id, $api,
 		$instructors, $resources, $recordtimeparser) = @_;
 
-	my $self = $class->SUPER::new($chat_id, $api);
+	my $self = $class->SUPER::new($chat_id, $api); # init instance of parent class (BaseFSMController)
 	$self->{instructor} = $instructors->name($user->{id});
 	$self->{resources} = $resources;
 	$self->{recordtimeparser} = $recordtimeparser;
