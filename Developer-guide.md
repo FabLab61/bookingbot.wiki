@@ -32,7 +32,7 @@ sub new {
 ```
 
 
-So call of this method will be
+So call of this method will be (_FSMFactory.pm_)
 
 ```perl
 InstructorFSMController->new(
@@ -43,4 +43,30 @@ InstructorFSMController->new(
 			$self->{resources},
 			$self->{recordtimeparser}));
 }
+```
+
+When following style guide
+
+```perl
+sub new {
+	my ($class, $params) = @_; # $params - hash with named parameters
+	my $self = $class->SUPER::new($params->{chat_id}, $params->{api}); # init instance of parent class (BaseFSMController)
+	$self->{instructor} = ($params->{instructors})->name($params->{user}{id});
+	$self;
+}
+
+has recources;
+has recordtimeparser;
+has log => Log->new("instructorfsmcontroller");
+
+# ...
+
+InstructorFSMController->new(
+	user => $user,
+	chat_id => $chat_id,
+	api => $self->{api},
+	instructors => $self->{instructors},
+	resources => $self->{resources},
+	recordtimeparser => $self->{recordtimeparser}
+);
 ```
