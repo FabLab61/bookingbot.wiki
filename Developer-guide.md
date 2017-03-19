@@ -11,6 +11,7 @@ https://metacpan.org/pod/distribution/perl/pod/perlobj.pod
 # Particular guidelines
 
 It's good idea to always pass arguments to new class or function as named hashes if arguments > 2.
+Named params are always better
 
 So don't do like this (_InstructorFSMController.pm_)
 
