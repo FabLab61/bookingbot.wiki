@@ -8,7 +8,34 @@ https://metacpan.org/pod/distribution/perl/pod/perlootut.pod
 
 https://metacpan.org/pod/distribution/perl/pod/perlobj.pod
 
-# Particular guidelines
+# IDE recommendations
+
+I recommend to use [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/) with [Perl Plugin](https://github.com/Camelcade/Perl5-IDEA)
+
+It allow quicky:
+
+* jump to variable or function declaration (Ctr+B shortcut)
+* find a class by name (Ctrl+N)
+* auto-tidy and auto-indent source code before commit
+
+# Run tests before commit
+
+```dockerctl.sh prove```
+
+
+# Useful perl modules for debug
+
+[Data::Dumper](https://metacpan.org/pod/Data::Dumper)
+
+E.g. you can STDOUT all input parameters of particular method: 
+
+```perl
+sub list {
+	my ($calendar, $span) = @_;
+	warn "".(caller(0))[3]."() : ".Dumper \@_; # return a list, $calendar - first element, $span - second
+```
+
+# Particular code guidelines
 
 It's good idea to always pass arguments to new class or function as named hashes if arguments > 2.
 Named params are always better
