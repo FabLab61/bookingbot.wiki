@@ -1,12 +1,22 @@
+Learn Perl in about 2 hours 30 minutes - http://qntm.org/files/perl/perl.html
+
 # General guidelines
+
+## OOP
+
+https://metacpan.org/pod/distribution/perl/pod/perlootut.pod  [RUS](https://metacpan.org/pod/distribution/POD2-RU/lib/POD2/RU/perlootut.pod)
+
+https://metacpan.org/pod/distribution/perl/pod/perlobj.pod
+
+## Style
 
 https://metacpan.org/pod/distribution/perl/pod/perlstyle.pod
 
 https://metacpan.org/pod/distribution/Perl-Tidy/bin/perltidy
 
-https://metacpan.org/pod/distribution/perl/pod/perlootut.pod
+## Mojolicious
 
-https://metacpan.org/pod/distribution/perl/pod/perlobj.pod
+https://habrahabr.ru/post/233991/
 
 # IDE recommendations
 
