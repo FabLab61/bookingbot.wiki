@@ -45,6 +45,8 @@ sub list {
 	warn "".(caller(0))[3]."() : ".Dumper \@_; # return a list, $calendar - first element, $span - second
 ```
 
+[Class::Inspector](https://metacpan.org/pod/Class::Inspector)
+
 # Particular code guidelines
 
 It's good idea to always pass arguments to new class or function as named hashes if arguments > 2.
