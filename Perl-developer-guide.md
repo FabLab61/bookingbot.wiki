@@ -20,6 +20,10 @@ https://metacpan.org/pod/distribution/Perl-Tidy/bin/perltidy
 
 https://habrahabr.ru/post/233991/
 
+## Other good learning resources 
+
+https://www.youtube.com/user/gabor529/videos
+
 # IDE recommendations
 
 I recommend to use [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/) with [Perl Plugin](https://github.com/Camelcade/Perl5-IDEA)
