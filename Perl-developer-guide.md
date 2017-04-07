@@ -8,6 +8,8 @@ https://metacpan.org/pod/distribution/perl/pod/perlootut.pod  [RUS](https://meta
 
 https://metacpan.org/pod/distribution/perl/pod/perlobj.pod
 
+https://perlmaven.com/oop-with-moo
+
 ## Style
 
 https://metacpan.org/pod/distribution/perl/pod/perlstyle.pod
