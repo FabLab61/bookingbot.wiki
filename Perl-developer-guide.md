@@ -24,6 +24,8 @@ https://habrahabr.ru/post/233991/
 
 https://www.youtube.com/user/gabor529/videos
 
+http://modernperlbooks.com/books/modern_perl_2016/07-object-oriented-perl.html
+
 # IDE recommendations
 
 I recommend to use [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/) with [Perl Plugin](https://github.com/Camelcade/Perl5-IDEA)
