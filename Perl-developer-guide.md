@@ -20,6 +20,10 @@ https://metacpan.org/pod/distribution/Perl-Tidy/bin/perltidy
 
 https://habrahabr.ru/post/233991/
 
+## Module naming conventions
+
+https://pause.perl.org/pause/query?ACTION=pause_namingmodules
+
 ## Other good learning resources 
 
 https://www.youtube.com/user/gabor529/videos
