@@ -10,6 +10,8 @@ https://metacpan.org/pod/distribution/perl/pod/perlobj.pod
 
 https://perlmaven.com/oop-with-moo
 
+https://metacpan.org/pod/distribution/Moose/lib/Moose/Cookbook.pod
+
 ## Style
 
 https://metacpan.org/pod/distribution/perl/pod/perlstyle.pod
@@ -23,6 +25,12 @@ https://habrahabr.ru/post/233991/
 ## Module naming conventions
 
 https://pause.perl.org/pause/query?ACTION=pause_namingmodules
+
+## Special variables
+
+The `@ISA` array contains a list of that class's parent classes, if any
+
+
 
 ## Other good learning resources 
 
