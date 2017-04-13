@@ -12,6 +12,8 @@ https://perlmaven.com/oop-with-moo
 
 https://metacpan.org/pod/distribution/Moose/lib/Moose/Cookbook.pod
 
+https://metacpan.org/pod/distribution/Moose/lib/Moose/Manual/Attributes.pod
+
 ## Style
 
 https://metacpan.org/pod/distribution/perl/pod/perlstyle.pod
