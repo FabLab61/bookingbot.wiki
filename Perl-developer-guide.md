@@ -3,6 +3,7 @@ Learn Perl in about 2 hours 30 minutes - http://qntm.org/files/perl/perl.html
 # General guidelines
 
 http://perldoc.perl.org/index-tutorials.html
+
 http://perldoc.perl.org/index-faq.html
 
 ## OOP
