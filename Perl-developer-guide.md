@@ -6,6 +6,8 @@ http://perldoc.perl.org/index-tutorials.html
 
 http://perldoc.perl.org/index-faq.html
 
+https://www.reg.ru/coding_standards
+
 ## OOP
 
 https://metacpan.org/pod/distribution/perl/pod/perlootut.pod  [RUS](https://metacpan.org/pod/distribution/POD2-RU/lib/POD2/RU/perlootut.pod)
