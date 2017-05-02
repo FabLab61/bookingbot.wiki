@@ -137,3 +137,17 @@ InstructorFSMController->new(
 	recordtimeparser => $self->{recordtimeparser}
 );
 ```
+
+
+Avoid such complex code
+
+```perl
+sub datetime_rule_instructor {
+	my ($self, $state, $update) = @_;
+	FSMUtils::_with_text($update, sub {
+		FSMUtils::_parse_value($state, sub {
+			$self->{dtf}->parse(shift);
+		}, shift);
+	});
+}
+```
