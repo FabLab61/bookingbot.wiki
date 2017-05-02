@@ -1,8 +1,6 @@
 Here is manual how to create a Google Authenticate file
 
-## 1. Install [goauth CLI tool](https://metacpan.org/release/API-Google) and OAuth2 plugin for Mojolicious
-
-```sudo cpanm API::Google Mojolicious::Plugin::OAuth2```
+## 1. Install [goauth CLI tool](https://metacpan.org/release/API-Google)
 
 ## 2. Run tool
 
