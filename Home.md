@@ -19,3 +19,6 @@ Check it with [cover](http://blogs.perl.org/users/neilb/2014/08/check-your-test-
 Documentation coverage
 
 https://metacpan.org/pod/Test::Pod::Coverage
+
+
+Instruments: https://github.com/hackerkid/bots
