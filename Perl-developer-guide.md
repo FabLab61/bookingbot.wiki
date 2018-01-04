@@ -60,6 +60,13 @@ It allow quicky:
 
 ```dockerctl.sh prove```
 
+# Generate cpanfile automatically
+
+```sudo cpanm App::scan_prereqs_cpanfile```
+
+then run `scan-prereqs-cpanfile`
+
+
 
 # Useful perl modules for debug
 
