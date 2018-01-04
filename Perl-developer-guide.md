@@ -66,6 +66,9 @@ It allow quicky:
 
 then run `scan-prereqs-cpanfile`
 
+```
+scan-prereqs-cpanfile > cpanfile
+sudo cpanm --installdeps .
 
 
 # Useful perl modules for debug
